@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Omar Bamuhid Portfolio</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Jost:ital,wght@0,300;0,400;0,500;1,300&display=swap">
+<style>
+/* VOICE: quiet, editorial, dark modern minimal — following Katrina's Canva reference
+   IDEA: an architect's printed monograph: big thin capitals, hairline rules, numbered plates
+   PICTURE: his own renders and drawing sheets, staggered like magazine spreads
+   COLOUR and TYPE: charcoal #1b1b1a, bone text, timber swatches from his renders; Jost light capitals
+   LAYOUT: name + intro, About—Me, training/specializations, numbered project grid, two feature spreads, get in touch */
+:root{color-scheme:dark;--bg:#1b1b1a;--ink:#e9e6e0;--mute:#9c988f;--line:#4a4844;--wood:#c08a5c}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:300 16.5px/1.65 Jost,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-weight:400;text-transform:uppercase;line-height:1.05;margin:0;text-wrap:balance}
+h2{font-size:clamp(28px,3.6vw,44px)}
+img{display:block;max-width:100%}a{color:inherit}
+.band{padding:clamp(40px,7vw,110px) max(5vw,16px)}.wrap{max-width:1200px;margin:0 auto}
+.rule{border:0;border-top:1px solid var(--line);margin:0}
+.num{font-size:14px;color:var(--mute);margin-bottom:10px}
+.ph{width:100%;object-fit:cover;cursor:zoom-in;background:#2a2927}
+.ph:focus-visible{outline:2px solid var(--wood);outline-offset:3px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+html{scroll-behavior:smooth}
+</style>
+</head>
+<body>
+
+<style>
+.hd{padding:clamp(28px,4vw,48px) max(5vw,16px) 0}
+.hd h1{font-size:clamp(54px,9vw,124px);font-weight:300;line-height:.95;letter-spacing:.01em}
+.th{display:grid;width:100%;grid-template-columns:minmax(0,1fr) auto;gap:24px 48px;align-items:end}
+.tc{list-style:none;margin:0;justify-self:end;padding:0 0 6px;display:grid;gap:14px;font-size:15px;text-align:right}
+.tc b{display:block;font-weight:500;font-size:12.5px;text-transform:uppercase;letter-spacing:.04em;color:var(--mute)}
+.tc a{text-decoration:none;color:var(--ink);border-bottom:1px solid var(--line);padding-bottom:1px}.tc a:hover{border-color:var(--wood)}
+.hd nav{display:flex;gap:22px;flex-wrap:wrap;justify-content:flex-start;margin-top:14px;padding-bottom:18px;font-size:14px;text-transform:uppercase}
+.hd nav a{text-decoration:none;color:var(--mute);padding:8px 0}.hd nav a:hover{color:var(--ink)}
+.hero{display:grid;grid-template-columns:1.15fr 1fr;gap:clamp(24px,5vw,80px);align-items:center;padding-top:28px}
+.hero .ph{aspect-ratio:16/10}
+.hero p{font-size:19px;max-width:34ch;margin:0}
+.hero small{display:block;margin-top:18px;color:var(--mute);font-size:14px}
+@media(max-width:700px){.th{grid-template-columns:1fr}.tc{text-align:left;grid-template-columns:1fr 1fr}.hero{grid-template-columns:1fr}}
+</style>
+<header class="hd"><div class="wrap">
+ <div class="th"><h1>Omar<br>Bamuhid</h1>
+ <ul class="tc"><li><b>Email</b><a href="mailto:omzbamuhid@gmail.com">omzbamuhid@gmail.com</a></li><li><b>WhatsApp</b><a href="https://wa.me/639559950758">+63 955 995 0758</a></li></ul></div>
+ <nav><a href="#about">About</a><a href="#projects">Projects</a><a href="#contact">Contact</a></nav>
+</div></header>
+<div style="padding:0 max(5vw,16px)"><div class="wrap"><hr class="rule"></div></div>
+<section class="band" style="padding-top:28px"><div class="wrap hero">
+ <img class="ph" data-src="dionio-r1" src="img/dionio-r1.jpg" alt="Two-storey residence, corner view" tabindex="0">
+ <div><p>I'm an architectural designer and Revit specialist based in the Philippines. Homes, commercial buildings and the drawings that get them built are my daily work. Let's build something together!</p>
+ <small>8 years in Revit · Remote · US hours or async</small></div>
+</div></section>
+
+<style>
+.about{display:grid;grid-template-columns:1fr 1fr;gap:clamp(24px,5vw,72px)}
+.about .stack{display:grid;gap:20px}
+.about .stack .ph{aspect-ratio:3/2}
+.about .stack .ph:last-child{width:78%;margin-left:22%}
+.am{display:flex;align-items:center;gap:20px;margin:8vw 0 28px}
+.am i{font-style:italic;font-weight:300}.am span{flex:0 1 120px;border-top:1px solid var(--ink)}
+.about p{margin:0 0 16px;max-width:52ch}
+@media(max-width:700px){.about{grid-template-columns:1fr}.am{margin-top:0;order:-1}.about .stack .ph:last-child{width:100%;margin:0}}
+</style>
+<section class="band" id="about"><div class="wrap about">
+ <div class="stack">
+  <img class="ph" data-src="barre-r1" src="img/barre-r1.jpg" alt="Hillside residence, infinity pool" loading="lazy" tabindex="0">
+  <img class="ph" data-src="barre-5" src="img/barre-5.jpg" alt="Hillside residence elevations" loading="lazy" tabindex="0" style="background:#fff;object-fit:contain">
+ </div>
+ <div>
+  <h2 class="am">About <span></span> <i>Me</i></h2>
+  <p>To me, every project is two things at once: the picture a client falls in love with, and the set of drawings a builder can trust. I work in Revit from the first massing to the final sheet, so the render and the construction documents always describe the same building.</p>
+  <p>Over eight years I've modelled and documented residences, commercial and mixed-use buildings, a hillside resort and a covered sports facility, producing exterior renders, architectural sheets and coordinated structural drawings, from foundations and pool walls to roof trusses. I'm now looking to bring that work to remote teams.</p>
+ </div>
+</div></section>
+
+
+
+<style>
+.list{display:grid;gap:clamp(48px,7vw,96px);margin-top:clamp(28px,4vw,48px)}
+.row{display:grid;grid-template-columns:minmax(0,1fr);gap:clamp(20px,3.5vw,48px);align-items:start;border-top:1px solid var(--line);padding-top:clamp(22px,3vw,36px)}
+.car{position:relative;background:#2a2927}
+.trk{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none}
+.trk::-webkit-scrollbar{display:none}
+.trk .ph{flex:0 0 100%;scroll-snap-align:start;aspect-ratio:16/10.5}
+.row.sheets .trk .ph{aspect-ratio:3/2}
+.dots{position:absolute;left:0;right:0;bottom:8px;display:flex;justify-content:center;gap:0;flex-wrap:wrap}
+.dots button{width:26px;height:26px;border:0;background:none;padding:0;cursor:pointer;display:grid;place-items:center}
+.dots button::after{content:"";width:7px;height:7px;border-radius:50%;background:rgba(120,120,120,.5);box-shadow:0 0 0 1px rgba(255,255,255,.6)}
+.dots button[aria-current=true]::after{background:var(--wood);width:18px;border-radius:4px}
+.car .arr{position:absolute;top:50%;translate:0 -50%;width:42px;height:42px;border-radius:50%;border:0;background:rgba(20,20,19,.6);color:#fff;font-size:20px;cursor:pointer;opacity:0;transition:opacity .2s}
+.car:hover .arr,.car .arr:focus-visible{opacity:1}.car .pv{left:10px}.car .nx{right:10px}
+.cnt{position:absolute;top:10px;right:10px;font-size:12.5px;background:rgba(20,20,19,.7);color:#fff;padding:2px 9px;border-radius:99px}
+.solo{overflow:hidden}.solo .ph{aspect-ratio:16/10.5;animation:pan 18s ease-in-out infinite alternate}
+@keyframes pan{from{transform:scale(1.04) translateX(-2%)}to{transform:scale(1.14) translateX(2.5%)}}
+.top{display:grid;grid-template-columns:minmax(0,2.5fr) minmax(0,1fr);gap:clamp(16px,2.5vw,32px);align-items:stretch}
+.top.one{grid-template-columns:minmax(0,1fr)}
+.capw{position:relative;min-height:200px}
+.capw .cap{position:absolute;inset:0;overflow-y:auto;scrollbar-width:thin;scrollbar-color:var(--line) transparent}
+.capw small{position:absolute;top:-22px;left:0;font-size:12.5px;color:var(--mute)}
+.side{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:clamp(16px,4vw,56px);align-items:start;margin-top:clamp(18px,2.5vw,28px)}
+.side .head2{grid-column:1/-1}
+.side p.d{max-width:66ch}
+.side h3{font-size:clamp(24px,2.6vw,32px);font-weight:400;margin:4px 0 10px}
+.side .meta{color:var(--wood);font-size:14.5px;margin:0 0 14px}
+.side p.d{margin:0 0 18px}
+.facts{display:grid;grid-template-columns:auto 1fr;gap:6px 16px;margin:0 0 18px;font-size:14.5px}
+.facts dt{color:var(--mute)}.facts dd{margin:0}
+.anim{margin-top:clamp(22px,3vw,34px);border-top:1px solid var(--line);padding-top:clamp(18px,2.5vw,28px)}
+.anim h4{font-weight:400;text-transform:uppercase;font-size:18px;margin:0 0 4px}
+.anim>p{color:var(--mute);font-size:14.5px;margin:0 0 16px}
+.vg{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:12px}
+.vg figure{margin:0;grid-column:span 2}.vg figure:nth-child(1),.vg figure:nth-child(2){grid-column:span 3}
+.vg video{display:block;width:100%;aspect-ratio:16/9;object-fit:cover;background:#2a2927;cursor:zoom-in}
+.vg figcaption{font-size:13.5px;color:var(--mute);margin-top:6px}
+.vg figure:only-child{grid-column:1/-1}
+@media(max-width:820px){.vg{grid-template-columns:1fr}.vg figure,.vg figure:nth-child(1),.vg figure:nth-child(2){grid-column:auto}}
+.cap{list-style:none;margin:0;padding:0;border-top:1px solid var(--line);counter-reset:c}
+.cap li{border-bottom:1px solid var(--line)}
+.cap button{all:unset;box-sizing:border-box;display:flex;gap:12px;width:100%;padding:9px 0;cursor:pointer;color:var(--mute);font-size:14.5px;line-height:1.35}
+.cap button::before{counter-increment:c;content:counter(c,decimal-leading-zero);color:var(--line);min-width:22px}
+.cap button[aria-current=true]{color:var(--ink)}.cap button[aria-current=true]::before{color:var(--wood)}
+.cap button:focus-visible{outline:1px solid var(--wood)}
+.sheet{background:#fff!important;object-fit:contain!important}
+.soon{border:1px dashed var(--line);display:grid;place-items:center;aspect-ratio:16/10.5;color:var(--mute);text-align:center;padding:20px}
+@media(hover:none){.car .arr{opacity:1}}
+@media(max-width:820px){.top,.side{grid-template-columns:1fr}.capw .cap{position:static;max-height:260px}.capw small{display:none}}
+</style>
+<section class="band" id="projects" style="padding-top:0"><div class="wrap">
+ <h2>Selected projects</h2>
+ <div class="list" id="list"></div>
+</div></section>
+
+<style>
+.ts{display:grid;grid-template-columns:1fr 1fr;gap:clamp(24px,6vw,96px)}
+.ts>div{border-top:1px solid var(--line);padding-top:26px}
+.ts>div:last-child{margin-top:clamp(0px,6vw,90px)}
+.ts h2{margin-bottom:28px}
+.ts ul{list-style:none;margin:0;padding:0;display:grid;gap:16px}
+.ts li b{display:block;font-weight:400}.ts li span{color:var(--mute)}
+@media(max-width:700px){.ts{grid-template-columns:1fr}.ts>div:last-child{margin-top:0}}
+</style>
+<section class="band" style="border-top:1px solid var(--line)"><div class="wrap ts">
+ <div><h2>Training and<br>work experience</h2><ul>
+  <li><b>BS Architecture</b><span>Western Mindanao State University (2016)</span></li>
+  <li><b>Revit Architecture</b><span>CADDMAX Learning Center, TESDA-accredited (2017)</span></li>
+  <li><b>Certificate in Computer Aided Drafting Design</b><span>CADD</span></li>
+  <li><b>Certificates in Drafting Technology and Building Technology &amp; Utilities</b></li>
+ </ul></div>
+ <div><h2>Specializations</h2><ul>
+  <li><b>Revit Modelling &amp; BIM</b><span>Eight years building complete project models</span></li>
+  <li><b>Construction Documents</b><span>Plans, elevations, sections, details and schedules</span></li>
+  <li><b>Structural Sheets</b><span>Foundation plans, pool structure, trusses, column schedules</span></li>
+  <li><b>3D Visualisation</b><span>Photoreal exterior renders with landscaping</span></li>
+ </ul></div>
+</div></section>
+<style>
+.ct{border-top:1px solid var(--line)}
+.ci{display:grid;grid-template-columns:1.7fr 1fr;gap:20px}.ci .ph{aspect-ratio:16/9;height:100%}
+.ct h2{margin:clamp(28px,4vw,48px) 0 24px}
+.cc{display:grid;grid-template-columns:repeat(4,auto);justify-content:start;gap:clamp(24px,6vw,96px)}
+.cc b{display:block;font-weight:500;text-transform:uppercase;font-size:14px}.cc span{color:var(--mute)}
+@media(max-width:700px){.ci{grid-template-columns:1fr}.cc{grid-template-columns:1fr}}
+</style>
+<section class="band ct" id="contact"><div class="wrap">
+ <div class="ci"><img class="ph" data-src="villa" src="img/villa.jpg" alt="Mediterranean-style residence" loading="lazy" tabindex="0"><img class="ph" data-src="pickle-r1" src="img/pickle-r1.jpg" alt="Covered pickleball court" loading="lazy" tabindex="0"></div>
+ <h2>Get in touch</h2>
+ <div class="cc">
+  <div><b>Based in</b><span>Zamboanga City,<br>Philippines</span></div>
+  <div><b>Email</b><span><a href="mailto:omzbamuhid@gmail.com">omzbamuhid@gmail.com</a></span></div>
+  <div><b>WhatsApp</b><span><a href="https://wa.me/639559950758">+63 955 995 0758</a></span></div>
+  <div><b>Hours</b><span>Flexible / async schedule</span></div>
+ </div>
+</div></section>
+<footer style="padding:24px max(5vw,16px) 36px;font-size:13px;color:var(--mute);text-align:center">© Omar W. Bamuhid · Client names and project data removed from drawing sheets</footer>
+
+<style>
+.lb{position:fixed;inset:0;z-index:50;background:rgba(10,10,9,.95);display:none;flex-direction:column;align-items:center;justify-content:center;padding:56px 12px 16px}
+.lb.on{display:flex}.lb img{max-height:calc(100vh - 120px);max-width:100%;object-fit:contain}
+.lb p{color:#ddd;font-size:14px;margin:10px 0 0;text-align:center}
+.lb button{position:absolute;background:rgba(255,255,255,.12);color:#fff;border:0;width:48px;height:48px;border-radius:50%;font-size:22px;cursor:pointer}
+.lb .x{top:10px;right:12px}.lb .pv{left:12px;top:50%}.lb .nx{right:12px;top:50%}
+</style>
+<div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="Image viewer"><button class="x" aria-label="Close">×</button><button class="pv" aria-label="Previous">‹</button><img alt=""><p></p><button class="nx" aria-label="Next">›</button></div>
+
+<script>
+{
+const P=[
+ {t:"Two-storey residence",meta:"Residential · Mercedes, Zamboanga City",sheets:1,
+  d:"A family home on an 873 sqm lot: master's bedroom, gym and kitchen wing downstairs, four bedrooms, a study and a terrace upstairs, all around a double-height atrium. I drafted the complete permit set, six architectural and three structural sheets.",
+  facts:[["Role","Drafted by Omar W. Bamuhid"],["Set","9 sheets · Architectural 1–6, Structural 1–3"],["Tools","Revit, rendering"]],
+  img:[["dionio-r3","Exterior render: front elevation"],["dionio-r2","Exterior render: entrance and balcony"],["dionio-r1","Exterior render: corner view with double-height glazing"],["dionio-1","Perspective, location plan, bearing lines and site development plan"],["dionio-2","First and second floor plans"],["dionio-3","Front, rear and side elevations"],["dionio-4","Building sections and stair detail"],["dionio-5","Reflected ceiling plans, door and window schedule"],["dionio-6","Kitchen and toilet & bath details, roof plan"],["dionio-7","Foundation, first and second floor framing plans"],["dionio-8","Footing, column and slab details, RC beam and girder list"],["dionio-9","Roof framing plan and truss details"]]},
+ {t:"Hillside residence with infinity pool",meta:"Residential · Lapakan, Zamboanga City",sheets:1,
+  d:"A two-storey home with a basement, set into a sloping lot. A safety room, maid's quarters and plant rooms sit below; the main floor opens from the living, dining and bar areas onto a deck, an indoor pond and an infinity pool; three bedrooms, a family area and a terrace look over an open atrium upstairs, under a roof deck. Complete 12-sheet permit set.",
+  facts:[["Role","Drafted by Omar W. Bamuhid"],["Set","12 sheets · Architectural 1–8, Structural 1–4"],["Tools","Revit, rendering"]],
+  img:[["barre-r1","Exterior render: infinity pool, water wall and rear terrace"],["barre-r2","Exterior render: entrance and covered pool lounge facing the sea"],["barre-1","Perspective, vicinity map, site development plan and bearing lines"],["barre-2","Basement floor plan, roof deck and roof plan"],["barre-3","First and second floor plans"],["barre-4","First and second floor reflected ceiling plans"],["barre-5","Front, rear and side elevations"],["barre-6","Longitudinal and cross sections, door and window schedule"],["barre-7","Kitchen and bar counter, toilet and bath with walk-in closet details"],["barre-8","Stair and swimming pool details"],["barre-9","Basement and first-floor foundation plans"],["barre-10","Second floor framing, roof beam and roof framing plans"],["barre-11","Footing, column and slab details, RC beam and girder list"],["barre-12","Swimming pool structural detail and roof trusses"]]},
+ {t:"Three-bedroom bungalow",meta:"Residential · Talabaan, Zamboanga City",sheets:1,
+  d:"A compact single-storey family home: an open living, dining and kitchen core, a master's bedroom and two bedrooms, laundry and a covered carport, under layered shed roofs with timber-slat accents. Complete multi-discipline permit set, from architectural and structural to electrical and plumbing, including a rainwater storage system.",
+  facts:[["Role","Drafted by Omar W. Bamuhid"],["Set","7 sheets · A-1 to A-3, S-1, E-1, P-1 to P-2"],["Tools","Revit, rendering"]],
+  img:[["talabaan-1","Perspective, site development plan, location plan and technical description"],["talabaan-2","Floor plan, reflected ceiling plan, elevations and sections"],["talabaan-3","Roof plan, kitchen and T&B details, door and window schedule"],["talabaan-4","Foundation and roof framing plans, footing and truss details"],["talabaan-5","Power and lighting layouts, riser diagram and schedule of loads"],["talabaan-6","Plumbing layout, isometric and septic tank detail"],["talabaan-7","Rainwater storage tank plan, rain gutter plan and detail section"]]},
+ {t:"Prefabricated burger house",meta:"Commercial · Tumaga, Zamboanga City",sheets:1,
+  vids:[["burger-anim-2","Coffee shop entrance and outdoor seating"],["burger-anim-3","Food court courtyard and parking"],["burger-anim-4","Aerial view of the container units and roof deck"],["burger-anim-5","Open-air dining courtyard"],["burger-anim-6","Kitchen serving window and steel stair"]],
+  d:"A two-level food-and-coffee stop built from prefabricated steel container units on a 458 sqm corner lot. A kitchen and coffee shop sit at ground level, with a meeting room and an outdoor dining deck reached by an external steel stair, set among an open-air food court and parking. The 40.86 sqm footprint keeps most of the lot for outdoor seating.",
+  facts:[["Role","Drafted by Omar W. Bamuhid"],["Set","4 sheets · Architectural 1–3, Structural 1"],["Tools","Revit, rendering"]],
+  img:[["burger-1","Perspective, site development plan, vicinity map and technical description"],["burger-2","Floor plans, elevations, sections, door and window schedule"],["burger-3","Ceiling plans, kitchen, accessible toilet and stair details"],["burger-4","Foundation, footing details, prefabricated steel structure and framing plans"]]},
+ {t:"Two-storey mixed-use building",meta:"Commercial · Lustre St., Sta. Catalina, Zamboanga City",sheets:1,
+  d:"A compact infill building on a tight urban lot between existing structures. Two roll-up-door rental spaces, an accessible comfort room and PWD parking sit at street level; three bedrooms with shared toilet and shower cubicles and a fire exit to a counterbalanced escape stair are above; a covered roof deck holds the kitchen, dining, laundry and utility room.",
+  facts:[["Role","Drafted by Omar W. Bamuhid"],["Set","6 sheets · Architectural 1–4, Structural 1–2"],["Tools","Revit, rendering"]],
+  img:[["lustre-1","Perspective, site development plan, vicinity map and bearing lines"],["lustre-2","Floor plans, roof deck, ceiling and roof plans"],["lustre-3","Front, rear and side elevations, cross and longitudinal sections"],["lustre-4","Door and window schedule, stair, PWD comfort room and toilet cubicle details"],["lustre-5","Tie beam, second floor and roof deck framing plans, structural requirements"],["lustre-6","Footing, column and slab details, RC beam and girder list"]]},
+ {t:"Prefabricated commercial building",meta:"Commercial · Campo Islam, Zamboanga City",sheets:1,
+  d:"Eight rentable commercial units, four per floor, built from prefabricated steel container units between concrete firewalls. Each unit opens through a roll-up door; an external steel stair and open corridor serve the upper floor, with accessible male and female toilets at ground level and front parking.",
+  facts:[["Role","Drafted by Omar W. Bamuhid"],["Set","4 sheets · Architectural 1–3, Structural 1"],["Tools","Revit, rendering"]],
+  img:[["campo-1","Perspective, site development plan, vicinity map and technical description"],["campo-2","Floor plans, elevations, cross and longitudinal sections"],["campo-3","Ceiling plans, stair, accessible toilet details, door and window schedule"],["campo-4","Foundation and framing plans, prefabricated steel structure, structural schedules"]]},
+ {t:"Hillside resort building",meta:"Commercial · Tolosa, Zamboanga City",sheets:1,
+  d:"A two-storey resort building on a 2,574 sqm sloping lot, raised on columns above the hillside. The road-level floor holds a multipurpose convention hall, reception, lobby and public toilets; below it, four guest suites each have a private bath and a balcony facing the view. The 180 sqm footprint leaves most of the wooded lot untouched.",
+  facts:[["Role","Drafted by Omar W. Bamuhid"],["Set","7 sheets · Architectural 1–5, Structural 1–2"],["Tools","Revit, rendering"]],
+  img:[["tolosa-r1","Exterior render: hillside view of the guest suites and balconies"],["tolosa-r2","Exterior render: road-level entrance, parking and sea view"],["tolosa-1","Perspective, location plan, site development plan and technical description"],["tolosa-2","Floor plans and ceiling plans"],["tolosa-3","Front, rear and side elevations, floor, ceiling and wall finishes"],["tolosa-4","Longitudinal and cross sections, door and window schedule"],["tolosa-5","Toilet and bath, reception counter and stair details"],["tolosa-6","Foundation and beam framing plans"],["tolosa-7","Footing, column and slab details, RC beam and girder list"]]},
+ {t:"Covered pickleball court",meta:"Sports facility · Tumaga, Zamboanga City",sheets:1,
+  vids:[["pickle-anim-1","Full walkthrough: street front, courts, viewing deck and lounge (1:52)"]],
+  d:"Four regulation pickleball courts under a 40 m long-span steel roof on angle-bar trusses and pipe columns, with an epoxy sports-floor system, shower rooms, toilets and a PWD toilet, and street-side parking. The set goes deep into the steel: a special moment-resisting frame, column, beam and footing schedules, base-plate connection details and material take-offs, plus full sanitary and drainage layouts.",
+  facts:[["Role","Drafted by Omar W. Bamuhid"],["Set","15 sheets · Architectural 1–5, Sanitary 1–3, Structural 1–7"],["Tools","Revit, rendering"]],
+  img:[["pickle-r1","Exterior render: street front with parking and long-span roof"],["pickle-r2","Exterior render: entrance and signage"],["pickle-r3","Interior render: courts from the viewing deck"],["pickle-r4","Interior render: courts under the steel trusses"],["pickle-r5","Interior render: court-level view toward the feature wall"],["pickle-1","Perspective, site development plan, property bearing lines, vicinity map"],["pickle-2","Floor plan with four courts and floor finish schedule"],["pickle-3","Front, rear and side elevations"],["pickle-4","Door and window schedule, sections, PWD comfort room detail"],["pickle-5","Roof plan"],["pickle-6","Waterline and sanitary line layout"],["pickle-7","Isometric waterline and sanitary layout"],["pickle-8","Rain collector, drain, catch basin and septic tank details, plumbing notes"],["pickle-9","3D view of the steel frame, isolated footing schedule, foundation plan"],["pickle-10","Column and wall schedule, column details C1–C10"],["pickle-11","Column details C11–C21 and beam schedule"],["pickle-12","Beam details B1–B12"],["pickle-13","Beam details B13–B32"],["pickle-14","Steel SMRF frame plan, frame elevations and material take-off"],["pickle-15","Concrete pedestal and base plate connection details, truss detail"]]},
+ {t:"Townhouse row",meta:"Multi-unit residential",d:"Repeating two-storey townhouse units with alternating firewall blades, timber accent panels and individual carports.",facts:[["Scope","Revit model, exterior render"]],img:[["townhouse","Townhouse row, street view"]]},
+ {t:"Three-storey dormitory",meta:"Institutional",d:"L-shaped dormitory with open corridors, external stairs and ground-floor parking under the upper floors.",facts:[["Scope","Revit model, exterior render"]],img:[["dormitory","Dormitory, courtyard view"]]},
+ {t:"Mediterranean-style residence",meta:"Residential",d:"Single-storey Spanish-revival home with clay tile roofs, arched openings and a two-storey tower, set behind a palm-lined drive.",facts:[["Scope","Revit model, exterior render"]],img:[["villa","Street elevation with palm-lined drive"]]}
+];
+const sheets=new Set();
+P.forEach(p=>{if(p.sheets)p.img.forEach(x=>{if(!/-r\d+$/.test(x[0]))sheets.add(x[0])})});
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const im=(s,a)=>`<img class="ph${sheets.has(s)?" sheet":""}" data-src="${s}" src="img/${s}.jpg" alt="${esc(a)}" loading="lazy" tabindex="0">`;
+document.getElementById("list").innerHTML=P.map((p,i)=>{
+ const set=p.img,multi=set.length>1;
+ const media=multi?`<div class="car" data-n="${set.length}"><div class="trk">${set.map(x=>im(x[0],x[1])).join("")}</div><span class="cnt">1 / ${set.length}</span><button class="arr pv" aria-label="Previous image">‹</button><button class="arr nx" aria-label="Next image">›</button><div class="dots">${set.map((x,k)=>`<button aria-label="Image ${k+1}"${k?"":' aria-current="true"'}></button>`).join("")}</div></div>`:`<div class="solo">${im(set[0][0],set[0][1])}</div>`;
+ const caps=multi?`<ol class="cap">${set.map((x,k)=>`<li><button data-k="${k}"${k?"":' aria-current="true"'}>${esc(x[1])}</button></li>`).join("")}</ol>`:"";
+ return `<article class="row${p.sheets?" sheets":""}"><div class="top${multi?"":" one"}">${media}${multi?`<div class="capw">${caps}</div>`:""}</div><div class="side"><div class="head2"><div class="num">${String(i+1).padStart(2,"0")}</div><h3>${esc(p.t)}</h3><p class="meta">${esc(p.meta)}</p></div><p class="d">${esc(p.d)}</p><dl class="facts">${p.facts.map(f=>`<dt>${esc(f[0])}</dt><dd>${esc(f[1])}</dd>`).join("")}</dl></div>${p.vids?`<div class="anim"><h4>Animated walkthroughs</h4><p>Rendered in Lumion from the same model. Click ${p.vids.length>1?"a clip":"the video"} to watch it full size${p.vids.length>1?"":" with sound"}.</p><div class="vg">${p.vids.map(v=>`<figure><video src="img/${v[0]}.mp4" poster="img/${v[0]}.jpg" muted loop playsinline preload="none" data-vid="${v[0]}" aria-label="${esc(v[1])}"></video><figcaption>${esc(v[1])}</figcaption></figure>`).join("")}</div></div>`:""}</article>`}).join("");
+const list=[];
+P.forEach(p=>p.img.forEach(x=>{if(!list.some(y=>y[0]===x[0]))list.push(x)}));
+document.querySelectorAll(".ph[data-src]").forEach(el=>{if(!list.some(x=>x[0]===el.dataset.src))list.push([el.dataset.src,el.alt])});
+// auto-swiping carousels
+const still=matchMedia("(prefers-reduced-motion:reduce)").matches;
+document.querySelectorAll(".row").forEach((row,ci)=>{
+ const c=row.querySelector(".car");if(!c)return;
+ const trk=c.querySelector(".trk"),n=+c.dataset.n,dots=[...c.querySelectorAll(".dots button")],caps=[...row.querySelectorAll(".cap button")],cnt=c.querySelector(".cnt");
+ let idx=0,paused=false,seen=false;
+ const go=k=>{idx=(k+n)%n;trk.scrollTo({left:idx*trk.clientWidth,behavior:still?"auto":"smooth"})};
+ trk.addEventListener("scroll",()=>{const k=Math.round(trk.scrollLeft/Math.max(1,trk.clientWidth));idx=k;dots.forEach((d,j)=>d.setAttribute("aria-current",j===idx));caps.forEach((d,j)=>d.setAttribute("aria-current",j===idx));const cl=row.querySelector(".capw .cap"),act=caps[idx];if(cl&&act&&cl.scrollHeight>cl.clientHeight){const t=act.parentNode.offsetTop-cl.clientHeight/2+act.parentNode.offsetHeight/2;cl.scrollTo({top:Math.max(0,t),behavior:still?"auto":"smooth"})}cnt.textContent=(idx+1)+" / "+n},{passive:true});
+ c.querySelector(".pv").addEventListener("click",()=>go(idx-1));
+ c.querySelector(".nx").addEventListener("click",()=>go(idx+1));
+ dots.forEach((d,j)=>d.addEventListener("click",()=>go(j)));
+ caps.forEach((d,j)=>d.addEventListener("click",()=>{go(j);paused=true;clearTimeout(row._t);row._t=setTimeout(()=>paused=false,8000)}));
+ row.addEventListener("pointerenter",()=>paused=true);row.addEventListener("pointerleave",()=>paused=false);
+ c.addEventListener("focusin",()=>paused=true);c.addEventListener("focusout",()=>paused=false);
+ c.addEventListener("touchstart",()=>{paused=true;clearTimeout(row._t);row._t=setTimeout(()=>paused=false,6000)},{passive:true});
+ const io=new IntersectionObserver(e=>{seen=e[0].isIntersecting},{threshold:.4});io.observe(c);
+ const delay=row.classList.contains("sheets")?5000:3800;
+ if(!still)setTimeout(()=>setInterval(()=>{if(!paused&&seen&&!document.hidden&&!lb.classList.contains("on"))go(idx+1)},delay),ci*700);
+ addEventListener("resize",()=>trk.scrollTo({left:idx*trk.clientWidth}));
+});
+const lb=document.getElementById("lb"),li=lb.querySelector("img"),lc=lb.querySelector("p");let cur=0;
+function show(i){cur=(i+list.length)%list.length;li.src="img/"+list[cur][0]+".jpg";li.alt=list[cur][1];li.style.background=sheets.has(list[cur][0])?"#fff":"none";lc.textContent=list[cur][1];lb.classList.add("on");lb.querySelector(".x").focus()}
+function open(el){show(list.findIndex(x=>x[0]===el.dataset.src))}
+document.addEventListener("click",e=>{const t=e.target.closest(".ph[data-src]");if(t)open(t)});
+document.addEventListener("keydown",e=>{if(lb.classList.contains("on")){if(e.key==="Escape")lb.classList.remove("on");if(e.key==="ArrowRight")show(cur+1);if(e.key==="ArrowLeft")show(cur-1);return}
+ const t=e.target.closest&&e.target.closest(".ph[data-src]");if(t&&(e.key==="Enter"||e.key===" ")){e.preventDefault();open(t)}});
+lb.querySelector(".x").onclick=()=>lb.classList.remove("on");lb.querySelector(".pv").onclick=()=>show(cur-1);lb.querySelector(".nx").onclick=()=>show(cur+1);
+lb.addEventListener("click",e=>{if(e.target===lb)lb.classList.remove("on")});
+}
+
+// animated walkthroughs: play when on screen, open large on click
+{const still2=matchMedia("(prefers-reduced-motion:reduce)").matches;
+const vio=new IntersectionObserver(es=>es.forEach(e=>{const v=e.target;if(e.isIntersecting&&!still2){v.play().catch(()=>{})}else{v.pause()}}),{threshold:.35});
+document.querySelectorAll(".vg video").forEach(v=>vio.observe(v));
+const vb=document.createElement("div");vb.className="lb";vb.setAttribute("role","dialog");vb.setAttribute("aria-modal","true");
+vb.innerHTML='<button class="x" aria-label="Close">×</button><video controls playsinline style="max-height:calc(100vh - 120px);max-width:100%"></video><p></p>';
+document.body.appendChild(vb);const bv=vb.querySelector("video");
+const closeV=()=>{bv.pause();bv.removeAttribute("src");bv.load();vb.classList.remove("on")};
+document.addEventListener("click",e=>{const v=e.target.closest(".vg video");if(!v)return;bv.src=v.src;bv.poster=v.poster;vb.querySelector("p").textContent=v.getAttribute("aria-label");vb.classList.add("on");bv.play().catch(()=>{});vb.querySelector(".x").focus()});
+vb.querySelector(".x").onclick=closeV;vb.addEventListener("click",e=>{if(e.target===vb)closeV()});
+addEventListener("keydown",e=>{if(e.key==="Escape"&&vb.classList.contains("on"))closeV()});}
+</script>
+</body>
+</html>
