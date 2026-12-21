@@ -162,7 +162,7 @@ html{scroll-behavior:smooth}
 @media(max-width:700px){.ci{grid-template-columns:1fr}.cc{grid-template-columns:1fr}}
 </style>
 <section class="band ct" id="contact"><div class="wrap">
- <div class="ci"><img class="ph" data-src="villa" src="img/villa.jpg" alt="Mediterranean-style residence" loading="lazy" tabindex="0"><img class="ph" data-src="pickle-r1" src="img/pickle-r1.jpg" alt="Covered pickleball court" loading="lazy" tabindex="0"></div>
+ <div class="ci"><img class="ph" data-src="villa" src="./villa.jpg" alt="Mediterranean-style residence" loading="lazy" tabindex="0"><img class="ph" data-src="pickle-r1" src="./pickle-r1.jpg" alt="Covered pickleball court" loading="lazy" tabindex="0"></div>
  <h2>Get in touch</h2>
  <div class="cc">
   <div><b>Based in</b><span>Zamboanga City,<br>Philippines</span></div>
@@ -226,12 +226,12 @@ const P=[
 const sheets=new Set();
 P.forEach(p=>{if(p.sheets)p.img.forEach(x=>{if(!/-r\d+$/.test(x[0]))sheets.add(x[0])})});
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
-const im=(s,a)=>`<img class="ph${sheets.has(s)?" sheet":""}" data-src="${s}" src="img/${s}.jpg" alt="${esc(a)}" loading="lazy" tabindex="0">`;
+const im=(s,a)=>`<img class="ph${sheets.has(s)?" sheet":""}" data-src="${s}" src="./${s}.jpg" alt="${esc(a)}" loading="lazy" tabindex="0">`;
 document.getElementById("list").innerHTML=P.map((p,i)=>{
  const set=p.img,multi=set.length>1;
  const media=multi?`<div class="car" data-n="${set.length}"><div class="trk">${set.map(x=>im(x[0],x[1])).join("")}</div><span class="cnt">1 / ${set.length}</span><button class="arr pv" aria-label="Previous image">‹</button><button class="arr nx" aria-label="Next image">›</button><div class="dots">${set.map((x,k)=>`<button aria-label="Image ${k+1}"${k?"":' aria-current="true"'}></button>`).join("")}</div></div>`:`<div class="solo">${im(set[0][0],set[0][1])}</div>`;
  const caps=multi?`<ol class="cap">${set.map((x,k)=>`<li><button data-k="${k}"${k?"":' aria-current="true"'}>${esc(x[1])}</button></li>`).join("")}</ol>`:"";
- return `<article class="row${p.sheets?" sheets":""}"><div class="top${multi?"":" one"}">${media}${multi?`<div class="capw">${caps}</div>`:""}</div><div class="side"><div class="head2"><div class="num">${String(i+1).padStart(2,"0")}</div><h3>${esc(p.t)}</h3><p class="meta">${esc(p.meta)}</p></div><p class="d">${esc(p.d)}</p><dl class="facts">${p.facts.map(f=>`<dt>${esc(f[0])}</dt><dd>${esc(f[1])}</dd>`).join("")}</dl></div>${p.vids?`<div class="anim"><h4>Animated walkthroughs</h4><p>Rendered in Lumion from the same model. Click ${p.vids.length>1?"a clip":"the video"} to watch it full size${p.vids.length>1?"":" with sound"}.</p><div class="vg">${p.vids.map(v=>`<figure><video src="img/${v[0]}.mp4" poster="img/${v[0]}.jpg" muted loop playsinline preload="none" data-vid="${v[0]}" aria-label="${esc(v[1])}"></video><figcaption>${esc(v[1])}</figcaption></figure>`).join("")}</div></div>`:""}</article>`}).join("");
+ return `<article class="row${p.sheets?" sheets":""}"><div class="top${multi?"":" one"}">${media}${multi?`<div class="capw">${caps}</div>`:""}</div><div class="side"><div class="head2"><div class="num">${String(i+1).padStart(2,"0")}</div><h3>${esc(p.t)}</h3><p class="meta">${esc(p.meta)}</p></div><p class="d">${esc(p.d)}</p><dl class="facts">${p.facts.map(f=>`<dt>${esc(f[0])}</dt><dd>${esc(f[1])}</dd>`).join("")}</dl></div>${p.vids?`<div class="anim"><h4>Animated walkthroughs</h4><p>Rendered in Lumion from the same model. Click ${p.vids.length>1?"a clip":"the video"} to watch it full size${p.vids.length>1?"":" with sound"}.</p><div class="vg">${p.vids.map(v=>`<figure><video src="./${v[0]}.mp4" poster="./${v[0]}.jpg" muted loop playsinline preload="none" data-vid="${v[0]}" aria-label="${esc(v[1])}"></video><figcaption>${esc(v[1])}</figcaption></figure>`).join("")}</div></div>`:""}</article>`}).join("");
 const list=[];
 P.forEach(p=>p.img.forEach(x=>{if(!list.some(y=>y[0]===x[0]))list.push(x)}));
 document.querySelectorAll(".ph[data-src]").forEach(el=>{if(!list.some(x=>x[0]===el.dataset.src))list.push([el.dataset.src,el.alt])});
@@ -256,7 +256,7 @@ document.querySelectorAll(".row").forEach((row,ci)=>{
  addEventListener("resize",()=>trk.scrollTo({left:idx*trk.clientWidth}));
 });
 const lb=document.getElementById("lb"),li=lb.querySelector("img"),lc=lb.querySelector("p");let cur=0;
-function show(i){cur=(i+list.length)%list.length;li.src="img/"+list[cur][0]+".jpg";li.alt=list[cur][1];li.style.background=sheets.has(list[cur][0])?"#fff":"none";lc.textContent=list[cur][1];lb.classList.add("on");lb.querySelector(".x").focus()}
+function show(i){cur=(i+list.length)%list.length;li.src="./"+list[cur][0]+".jpg";li.alt=list[cur][1];li.style.background=sheets.has(list[cur][0])?"#fff":"none";lc.textContent=list[cur][1];lb.classList.add("on");lb.querySelector(".x").focus()}
 function open(el){show(list.findIndex(x=>x[0]===el.dataset.src))}
 document.addEventListener("click",e=>{const t=e.target.closest(".ph[data-src]");if(t)open(t)});
 document.addEventListener("keydown",e=>{if(lb.classList.contains("on")){if(e.key==="Escape")lb.classList.remove("on");if(e.key==="ArrowRight")show(cur+1);if(e.key==="ArrowLeft")show(cur-1);return}
